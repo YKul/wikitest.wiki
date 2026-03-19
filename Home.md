@@ -35,7 +35,7 @@ A ChatGPT AI assistant (AI Chat) is also available from the sidebar, pre-prompte
 
 7. The right side header menu identifies the user account being used and has buttons for downloading zip files of result tables and figures produced. Use the *Save* switches at the bottom of each tool tab to include results in the downloadable zip file. Alternatively, most plots can be saved directly from the interactive plot interfaces. 
 
-<img src="images/menu_help1.png">
+<img src="images/menu_help1.png" width = "15%">
 
 ### Data Inputs
 
@@ -45,7 +45,7 @@ A ChatGPT AI assistant (AI Chat) is also available from the sidebar, pre-prompte
 
 3. **Data input:** Upload taxonomy table in one of two admissable format.
 
-<img alt="Help graphic for data input" src="images/file_input_formats.png">
+<img src="images/file_input_formats.png" width = "100%" alt="Help graphic for data input">
 
 ### Best Practices
 
@@ -129,6 +129,6 @@ Most common problems encountered while using Pelorus trigger a notification warn
 
 7. Click **Map Samples/Refresh to run PPCA with current settings from steps 1-6. In the scatterplot generated, points are individual samples and clusters of points represent more closely related communities. The X and Y axes in these figures are components composed of microorganisms that most contribute to differences between sample communities. The variation in the data explained by the plot is shown in the title at the top as a percentage (e.g, 76% variation captured) along with the number of samples, total and filtered number of sequences (e.g., ASVs).
 
-<img src = images/PPCA_help1.png width = "100%" alt = "Help graphic for PPCA">
-<img src = images/file_input_formats.png width = "100%" alt = "Help graphic for PPCA>
+<img src = "images/PPCA_help1.png" width = "100%" alt = "Help graphic for PPCA">
+<img src = "images/file_input_formats.png width" = "100%" alt = "Help graphic for PPCA>
                                                                                            
