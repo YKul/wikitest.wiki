@@ -91,7 +91,7 @@ Although not a parameter, users can also choose to filter their variables by set
 
 Most common problems encountered while using Pelorus trigger a notification warning or error message to appear on the header bar. Troubleshooting is usually as simple as understanding the cause. The following lists summarize some general and specific causes of problems.
 
-#### General Problems:
+#### General Problems
 
 * Non-numeric entries in an abundance table of counts
 * Incorrect input table dimensions (e.g., a single row or column
@@ -104,7 +104,7 @@ Most common problems encountered while using Pelorus trigger a notification warn
 * Model failures are sometimes caused by specific issues with convergence or limited values in data even when loaded correctly.
 * Out of memory: as Pelorus continues to grow and scale up with its user base this will no longer be an issue. However, occassionally it is possible to be disconnected from the server hosting Pelorus if memory runs out in a session. In this situation, users can reload the website to start a new session. The development team behind Pelorus are working to migrate the service to avoid this possibility.
 
-#### Specific Problems:
+#### Specific Problems
 
 * Uploading abundance tables in which samples are columns without selecting the *Samples as columns* checkbox option
 * Non-standard date format columns, standard is year, month, day (YYYY-MM-DD)
@@ -192,3 +192,57 @@ Below the data inputs (steps 1-3), choose a metadata column. Set by which values
 <img src="images/NMF_help2.png" width = "100%" alt = "Help graphic for NMF">
 
 ## Alpha and Beta Diversity Help
+
+1. Select categorical metadata variable from the sidebar menu to group alpha and beta divsersity comparisons",style = "margin-bottom: 12px;"),
+                              
+2. Click Alpha-Beta diversity button
+
+3. Click Diversity tests button to run Kruskal-Wallis (KW), Dunn, and PERMANOVA tests on alpha and beta diversity results
+
+4. Boxplot results of alpha diversity for metadata categories selected.
+                              
+5. Output of KW and Dunn tests. Dunn test is a non-parametric post-hoc test used to determine which specific pairs of groups differ significantly following a significant Kruskal-Wallis test with more than two groups.
+                              
+<img src="images/diversity_help1.png" width = "100%" alt = "Help graphic for Alpha Diversity">
+                              
+6. Non-metric Multi-dimensional Scaling (NMDS) plot output of beta diversity results using Bray-Curtis dissimilarity and labelled by metadata covariate levels.
+                              
+7. Results of PERMANOVA test using Bray-Curtis dissimilarity
+<img src="images/diversity_help2.png" width = "100%" alt = "Help graphic for Beta Diversity">
+
+## Subsampleing Ranking and Forward (SuRF) Selection Help
+
+1. Select the response variable to predict from your metadata. Currently, only numeric or binary repsonse variables are admissible. Note that binary response groups should have at least 10 samples per group, but that this is only a minimum and quality of model results depends on adequate sample sizes for the users' underlying research objective. A *Log scale* checkbox is provided to optionally log transform numeric responses.
+
+2. Click Variable ranking to perform subsampling and ranking (SuR).
+
+3. Click Variable selection to perform forward selection with SuR results (SuRF).
+
+4. SuR output table of sequence variables (e.g., taxa) ranked by the percentage of models in which they were selected. For example, from many microbe candidates, these are the taxa that are the best predictors of the response variable over 1000 LASSO regression models.
+                                                                    
+<img src="images/surf_help1.png" width = "100%" alt = "Help graphic for SuRF">
+                                                                    
+5. Relative abundance of ranked sequence variables is plotted against the metadata response variable to assess the predictor relationship (i.e., positive or negative, small or large changes in the response as predictor abundances increase). Like most Pelorus plots, it is interactive and individual sequences (ASVs/OTUs) can be selected by clicking the legend.
+                                                                    
+6. SuRF selected predictors are output in a table after the forward selection procedure with a p-value.
+                                                                    
+<img src="images/surf_help2.png" width = "100%" alt = "Help graphic for SuRF">
+
+## Abundance Bar Chart (ABC) Help
+
+1. From the sidebar, set the categorical metadata grouping variable you want to use to plot abundance bar charts (ABCs) of sample groups. At any time you can also optionally filter data by categories or values.
+
+2. Specify taxonomic ranks and names from amplicon data to plot. For example, in the screenshot below, seven genera are selected (i.e., Bacillus, Enterococcus, etc...). The *Include other* checkbox is provided for users to include all abundances of sequences not specified in an *Other*  grouping.
+
+3. Alternatively, a range of abundance quantiles can be plotting using the slider. **Note: plotting too many variables makes bar charts overly busy and difficult to read.** We recommend an upper limit around 12 which may contrain the range of abundances selected.<br/>
+Click Plot bar chart.
+    
+4. A boxplot is displayed of relative abundances grouped by selected sequences and metadata categories.
+
+<img src="images/abc_help1.png" width = "100%" alt = "Help graphic for ABC">                                                                    
+
+5. Another option is to selected individual samples from the sidebar from which to plot relative abundances.
+
+6. The Plot bar chart button also produces an bar chart of abundances averaged over each group of the metadata variable. However, if individual samples are selected as in step 5, then the relative abundances within each sample are plotted. **Note the Other bars (yellow) included in the plot and legend.**
+
+tags$img(src = "abc_help2.png", width = "100%", alt = "Help graphic for ABC")
