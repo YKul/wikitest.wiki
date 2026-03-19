@@ -53,6 +53,7 @@ A ChatGPT AI assistant (AI Chat) is also available from the sidebar, pre-prompte
 3. **Data input:** Upload taxonomy table in one of two admissable format.
 
 ![Help graphic for data input](images/file_input_formats.png|Help graphic for data input)
+<img alt="Help graphic for data input" src="images/file_input_formats.png">
 
 ### Best Practices
 
