@@ -59,8 +59,7 @@ At this stage, users should also consider if their metadata is formatted in a wa
 
 3. Select individual samples or clusters on the interactive PPCA plot to create indicators for sample groups of further investigation.
 
-4. Run differential abundance (DA) diagnostics using *radEmu* and metadata sample categories, or PPCA selected groups, to compare DA genera to large loading genera from PPCA. The DA test can take longer to run so it is best practice to test a smaller number of variables with larger DA estimates and smaller errors from the initial *radEmu* assessment plot. Alternatively, a subset of taxa selected by quantile range can be used to reduce computation time.
-
+4. Run differential abundance (DA) diagnostics using *radEmu* and metadata sample categories, or PPCA selected groups, to compare DA genera to large loading genera from PPCA. The DA test can take longer to run so it is best practice to test a smaller number of variables with larger DA estimates and smaller errors from the initial *radEmu* assessment plot. Alternatively, a subset of taxa selected by quantile range can be used to reduce computation time.<br/><br/>
 Alpha diversity assessments and tests provide useful summaries to establish trends in the number of different taxa present (richness) and how evenly abundances are distributed (Shannon index) within samples and sample groups.
 
 5. Explore potential sub-communities and compare their composition to sets of taxa identified from PPCA and DA. Depending on samples size, comparing two to five assemblages with appropriate x- and y- axis metadata can reveal important community structures. In the absense of metadata, PPCA may provide interesting sample groups to visualize assemblages.
@@ -68,6 +67,7 @@ Alpha diversity assessments and tests provide useful summaries to establish tren
 If biomarker discovery is a research objective, SuR(F) may additionally identify predictors from thousands of candidate sequence variables. SuRF can also take longer to run and requires more computational resources. Unless sample size is smaller (10<N<50), it is currently best practice to run Variable ranking (SuR) or Variable selection (SuRF) with a specific set of candidate taxa using the Exlusion data preparation menu.
 
 6. Collate results from steps 2-6 and intepret if abundance data or metadata should be further filtered or modified to rerun a more targeted analysis
+
 7. **Output:** Save or download results (tables and figures) directly from interactive plots or using the Save switches at the bottom of each tab.
 
 <img src="images/best_practices_flowchart.png">
@@ -116,9 +116,12 @@ Most common problems encountered while using Pelorus trigger a notification warn
 ## Poisson Principal Component Analysis (PPCA) Map of Community-wide Variation
 
 1. **Data input:** Upload sample counts table of sequence variables (e.g., ASVs/OTUs) in required format. Select the checkbox for ",em("Samples as columns")," if your samples are columns.",style = "margin-bottom: 12px;"),
+
 2. **Data input:** Upload metadata file in required format.",style = "margin-bottom: 12px;"),
+
 3. **Data input:** Upload taxonomy table in one of two admissable format.",style = "margin-bottom: 12px;"),
-4. Set the quantile range of count variables to filter. The default is to retain only the largest 10% of DNA sequence counts and remove the lowest 90%. This can be adjusted to include less abundant or conditionally rarer sequences (e.g., taxa). In the settings menu ",span(style="display: inline-block;",icon("gear")),", data quantiles can be viewed and the number and selection of principal components to plot is also adjusted here.",style = "margin-bottom: 12px;"),
+
+4. Set the quantile range of count variables to filter. The default is to retain only the largest 10% of DNA sequence counts and remove the lowest 90%. This can be adjusted to include less abundant or conditionally rarer sequences (e.g., taxa). In the settings menu :gear: data quantiles can be viewed and the number and selection of principal components to plot is also adjusted here.",style = "margin-bottom: 12px;"),
 Choose a colour label for sample points from metadata columns, optionally log transformed for larger scale positive metadata covariates.",style = "margin-bottom: 12px;"),
 Choose a shape label for sample points from a categorical metadata column, and up to five shapes",style = "margin-bottom: 12px;"),
 Click ", strong("Map Samples/Refresh")," to run PPCA with current settings from steps 1-6. In the scatterplot generated, points are individual samples and clusters of points represent more closely related communities. The X and Y axes in these figures are components composed of microorganisms that most contribute to differences between sample communities. The variation in the data explained by the plot is shown in the title at the top as a percentage (e.g, 76% variation captured) along with the number of samples, total and filtered number of sequences (e.g., ASVs).",style = "margin-bottom: 12px;")
