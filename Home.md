@@ -86,3 +86,4 @@ A major purpose of Pelorus is to simplify parameter settings for non-expert user
 Although not a parameter, users can also choose to filter their variables by setting a quantile range of abundance, prevalence, or rarity of sequences. Abundance quantile values are displayed to help users determine appropriate cutoff thresholds. For example, for demonstration dataset DS1, the loaded abundance data only has OTUs with counts greater than one around the 35th percentile. Therefore, users seeking to explore taxa with more than a single count should set the abundance range to cover the quantile interval 0.35 to 1.
 
 #### Community-Wide (PPCA)
+
