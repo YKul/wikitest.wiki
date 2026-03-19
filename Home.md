@@ -132,6 +132,8 @@ Most common problems encountered while using Pelorus trigger a notification warn
 <img src = "images/PPCA_help1.png" width = "100%" alt = "Help graphic for PPCA">
 
 <img src = "images/file_input_formats.png" width = "100%" alt = "Help graphic for PPCA">
+
+<h1 style="font-weight: normal">Test</h1>
                                                                                         
 <h5 style="font-weight: normal;"><strong>Optionally Filter samples by metadata category:</strong> Below the data inputs (steps 1-3), choose a metadata column. Set by which values to filter the data.</h5>
 
