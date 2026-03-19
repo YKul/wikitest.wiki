@@ -135,4 +135,19 @@ Most common problems encountered while using Pelorus trigger a notification warn
                                                                                         
 **Optionally Filter samples by metadata category:** Below the data inputs (steps 1-3), choose a metadata column. Set by which values to filter the data.
 
-<h3 style="margin-left: 20px; padding-left: 20px; font-size: 16px; color: #333;">Explore functional capabilities of influential sequence variables (e.g., taxa) with respect to sample map</h3>
+<h3>Explore functional capabilities of influential sequence variables (e.g., taxa) with respect to sample map</h3>
+
+8. Choose the number of largest loading sequence variables from the settings <img src=images/gear.png width=14> menu (default 10). Then click **Plot sequences**. Loadings can be interpreted as the contribution of each sequence (e.g., ASV, OTU) to the X- and Y- axis components (e.g., PPC1 and PPC2). The largest loadings are therefore the most influential taxa in the current sample plot.
+
+9. A tree figure is plotted showing the simple phylogenetic relationships among the largest loading taxa at each tip. Genus level taxonomic rank is indicated by the leading *G* and the taxa is identified by the first eight letters of its name followed by the first seven characters of its unique identifier (asvId).
+
+10. An adjacent heatmap is plotted of loading values of each taxa for the principal components selected
+
+11. Adjacent indicators are plotted for genus group functions corresponding to two databases of known metabolic capabilities.
+
+12. Choose influential taxa with reported functions relevant to research questions or operational objectives from the plots in step 8-11. These taxa will be overlaid as arrows pointing to where they are more prevalent in the PPC map.
+
+<img src = "PPCA_help2.png", width = "100%", alt = "Help graphic for PPCA">
+
+<h3>Interactively select samples for integrated analysis</h3>
+
