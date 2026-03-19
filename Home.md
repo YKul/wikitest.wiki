@@ -132,7 +132,7 @@ Most common problems encountered while using Pelorus trigger a notification warn
 <img src = "images/PPCA_help1.png" width = "100%" alt = "Help graphic for PPCA">
 <img src = "images/file_input_formats.png" width = "100%" alt = "Help graphic for PPCA"><br/><br/>
                                                                                         
-<h4>Optionally Filter samples by metadata category</h4> 
+### Optionally Filter samples by metadata category
 
 Below the data inputs (steps 1-3), choose a metadata column. Set by which values to filter the data.
 
@@ -150,7 +150,7 @@ Below the data inputs (steps 1-3), choose a metadata column. Set by which values
 
 <img src="images/PPCA_help2.png" width = "100%" alt = "Help graphic for PPCA">
 
-<h3>Interactively select samples for integrated analysis</h3>
+### Interactively select samples for integrated analysis
 
 13. Select sample points of interest using interactive plot tools
 
