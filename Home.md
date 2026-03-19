@@ -1,3 +1,8 @@
+# Public Access Login
+
+Username: MOSOM<br/>
+Password: c1t1z3n-$c13nc3
+
 # Help Guide
 
 Welcome to the help section. For consolidated documentation covering all Pelorus help sections in one page, please see the [Microscape Observatory](https://github.com/MicroscapeObservatory) Github Wiki.
