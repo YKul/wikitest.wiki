@@ -135,4 +135,4 @@ Most common problems encountered while using Pelorus trigger a notification warn
                                                                                         
 <h5 style="font-weight: normal;">**Optionally Filter samples by metadata category:** Below the data inputs (steps 1-3), choose a metadata column. Set by which values to filter the data.</h5>
 
-<h4 style="font-weight: normal;">Explore functional capabilities of influential sequence variables (e.g., taxa) with respect to sample map</h4>
+<h4 style="margin-left: 20px; padding-left: 20px; font-size: 16px; color: #333;">Explore functional capabilities of influential sequence variables (e.g., taxa) with respect to sample map</h4>
