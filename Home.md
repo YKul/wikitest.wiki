@@ -133,6 +133,6 @@ Most common problems encountered while using Pelorus trigger a notification warn
 
 <img src = "images/file_input_formats.png" width = "100%" alt = "Help graphic for PPCA">
                                                                                         
-<h5>**Optionally Filter samples by metadata category:** Below the data inputs (steps 1-3), choose a metadata column. Set by which values to filter the data.</h5>
+<h5 style="font-weight: normal;">**Optionally Filter samples by metadata category:** Below the data inputs (steps 1-3), choose a metadata column. Set by which values to filter the data.</h5>
 
-<h4>Explore functional capabilities of influential sequence variables (e.g., taxa) with respect to sample map</h4>
+<h4 style="font-weight: normal;">Explore functional capabilities of influential sequence variables (e.g., taxa) with respect to sample map</h4>
