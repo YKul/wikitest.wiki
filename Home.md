@@ -115,17 +115,20 @@ Most common problems encountered while using Pelorus trigger a notification warn
 
 ## Poisson Principal Component Analysis (PPCA) Map of Community-wide Variation
 
-1. **Data input:** Upload sample counts table of sequence variables (e.g., ASVs/OTUs) in required format. Select the checkbox for ",em("Samples as columns")," if your samples are columns.",style = "margin-bottom: 12px;"),
+1. **Data input:** Upload sample counts table of sequence variables (e.g., ASVs/OTUs) in required format. Select the checkbox for *Samples as columns* if your samples are columns.
 
-2. **Data input:** Upload metadata file in required format.",style = "margin-bottom: 12px;"),
+2. **Data input:** Upload metadata file in required format.
 
-3. **Data input:** Upload taxonomy table in one of two admissable format.",style = "margin-bottom: 12px;"),
+3. **Data input:** Upload taxonomy table in one of two admissable format.
 
-4. Set the quantile range of count variables to filter. The default is to retain only the largest 10% of DNA sequence counts and remove the lowest 90%. This can be adjusted to include less abundant or conditionally rarer sequences (e.g., taxa). In the settings menu <img src=images/gear.png width=14> data quantiles can be viewed and the number and selection of principal components to plot is also adjusted here.",style = "margin-bottom: 12px;"),
-Choose a colour label for sample points from metadata columns, optionally log transformed for larger scale positive metadata covariates.",style = "margin-bottom: 12px;"),
-Choose a shape label for sample points from a categorical metadata column, and up to five shapes",style = "margin-bottom: 12px;"),
-Click ", strong("Map Samples/Refresh")," to run PPCA with current settings from steps 1-6. In the scatterplot generated, points are individual samples and clusters of points represent more closely related communities. The X and Y axes in these figures are components composed of microorganisms that most contribute to differences between sample communities. The variation in the data explained by the plot is shown in the title at the top as a percentage (e.g, 76% variation captured) along with the number of samples, total and filtered number of sequences (e.g., ASVs).",style = "margin-bottom: 12px;")
+4. Set the quantile range of count variables to filter. The default is to retain only the largest 10% of DNA sequence counts and remove the lowest 90%. This can be adjusted to include less abundant or conditionally rarer sequences (e.g., taxa). In the settings menu <img src=images/gear.png width=14>, data quantiles can be viewed and the number and selection of principal components to plot is also adjusted here.
 
-tags$img(src = "PPCA_help1.png", width = "100%", alt = "Help graphic for PPCA")
-                                                                                           tags$img(src = "file_input_formats.png", width = "100%", alt = "Help graphic for PPCA")
+5. Choose a colour label for sample points from metadata columns, optionally log transformed for larger scale positive metadata covariates.
+
+6. Choose a shape label for sample points from a categorical metadata column, and up to five shapes
+
+7. Click **Map Samples/Refresh to run PPCA with current settings from steps 1-6. In the scatterplot generated, points are individual samples and clusters of points represent more closely related communities. The X and Y axes in these figures are components composed of microorganisms that most contribute to differences between sample communities. The variation in the data explained by the plot is shown in the title at the top as a percentage (e.g, 76% variation captured) along with the number of samples, total and filtered number of sequences (e.g., ASVs).
+
+<img src = images/PPCA_help1.png width = "100%" alt = "Help graphic for PPCA">
+<img src = images/file_input_formats.png width = "100%" alt = "Help graphic for PPCA>
                                                                                            
