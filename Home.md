@@ -1,10 +1,3 @@
----
-title: "NGS"
-output: html_document
-date: "2026-03-19"
----
-
-
 # Help Guide
 
 Welcome to the help section. For consolidated documentation covering all Pelorus help sections in one page, please see the [Microscape Observatory](https://github.com/MicroscapeObservatory) Github Wiki.
@@ -75,7 +68,6 @@ Alpha diversity assessments and tests provide useful summaries to establish tren
 If biomarker discovery is a research objective, SuR(F) may additionally identify predictors from thousands of candidate sequence variables. SuRF can also take longer to run and requires more computational resources. Unless sample size is smaller (10<N<50), it is currently best practice to run Variable ranking (SuR) or Variable selection (SuRF) with a specific set of candidate taxa using the Exlusion data preparation menu.
 
 6. Collate results from steps 2-6 and intepret if abundance data or metadata should be further filtered or modified to rerun a more targeted analysis
-
 7. **Output:** Save or download results (tables and figures) directly from interactive plots or using the Save switches at the bottom of each tab.
 
 <img src="images/best_practices_flowchart.png">
@@ -87,3 +79,50 @@ Although not a parameter, users can also choose to filter their variables by set
 
 #### Community-Wide (PPCA)
 
+* The default number of principal *components* (PCs) and *top contributing taxa* loadings is 10.
+* PC Pairs are plotted for all PCs that explain more than 1% of variance of the data.
+* PC pairs can be displayed with discretized continuous metadata covariates set by the PPCA colour label. For example, try setting the number of discrete levels to two for a high and low division or set it to four quartiles
+
+#### Community Assembly (NMF)
+
+* The default number of *most predominant taxa* is 10.
+
+### Troubleshooting Common Problems
+
+Most common problems encountered while using Pelorus trigger a notification warning or error message to appear on the header bar. Troubleshooting is usually as simple as understanding the cause. The following lists summarize some general and specific causes of problems.
+
+#### General Problems:
+
+* Non-numeric entries in an abundance table of counts
+* Incorrect input table dimensions (e.g., a single row or column
+* Missing or non-unique identifiers for samples or variables (e.g., sampleId, asvId)
+* Data not loaded in the correct order: 1) Abundance table, 2) Metadata, 3) Taxonomy
+* Incorrect file formats (see above)
+* Missing entire input file or analysis step (e.g., missing abundance table)
+* No data remaining after filtering samples or variables
+* Not enough samples. The lower limit of samples required depends on each tool, but as a general rule, a minimum of 10 samples should be uploaded for most analyses.
+* Model failures are sometimes caused by specific issues with convergence or limited values in data even when loaded correctly.
+* Out of memory: as Pelorus continues to grow and scale up with its user base this will no longer be an issue. However, occassionally it is possible to be disconnected from the server hosting Pelorus if memory runs out in a session. In this situation, users can reload the website to start a new session. The development team behind Pelorus are working to migrate the service to avoid this possibility.
+
+#### Specific Problems:
+
+* Uploading abundance tables in which samples are columns without selecting the *Samples as columns* checkbox option
+* Non-standard date format columns, standard is year, month, day (YYYY-MM-DD)
+* Incorrect taxonomy file column names. See taxonomy input format above.
+* PICRUSt input file must have columns named *pathway* , *description* and at least one column name in common with the sample identifiers (sampleId) of the abunance table.
+* SuR(F) response variables must be binary or numeric valued. In addition, SuR variable ranking may not select any variables so you will not be able to proceed with SuRF variable selection.
+* Too many variables to properly visualize (e.g., too many taxa bars in a bar chart to distinguish)
+
+## Poisson Principal Component Analysis (PPCA) Map of Community-wide Variation
+
+1. **Data input:** Upload sample counts table of sequence variables (e.g., ASVs/OTUs) in required format. Select the checkbox for ",em("Samples as columns")," if your samples are columns.",style = "margin-bottom: 12px;"),
+2. **Data input:** Upload metadata file in required format.",style = "margin-bottom: 12px;"),
+3. **Data input:** Upload taxonomy table in one of two admissable format.",style = "margin-bottom: 12px;"),
+4. Set the quantile range of count variables to filter. The default is to retain only the largest 10% of DNA sequence counts and remove the lowest 90%. This can be adjusted to include less abundant or conditionally rarer sequences (e.g., taxa). In the settings menu ",span(style="display: inline-block;",icon("gear")),", data quantiles can be viewed and the number and selection of principal components to plot is also adjusted here.",style = "margin-bottom: 12px;"),
+Choose a colour label for sample points from metadata columns, optionally log transformed for larger scale positive metadata covariates.",style = "margin-bottom: 12px;"),
+Choose a shape label for sample points from a categorical metadata column, and up to five shapes",style = "margin-bottom: 12px;"),
+Click ", strong("Map Samples/Refresh")," to run PPCA with current settings from steps 1-6. In the scatterplot generated, points are individual samples and clusters of points represent more closely related communities. The X and Y axes in these figures are components composed of microorganisms that most contribute to differences between sample communities. The variation in the data explained by the plot is shown in the title at the top as a percentage (e.g, 76% variation captured) along with the number of samples, total and filtered number of sequences (e.g., ASVs).",style = "margin-bottom: 12px;")
+
+tags$img(src = "PPCA_help1.png", width = "100%", alt = "Help graphic for PPCA")
+                                                                                           tags$img(src = "file_input_formats.png", width = "100%", alt = "Help graphic for PPCA")
+                                                                                           
