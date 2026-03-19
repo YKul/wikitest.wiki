@@ -42,6 +42,8 @@ A ChatGPT AI assistant (AI Chat) is also available from the sidebar, pre-prompte
 
 7. The right side header menu identifies the user account being used and has buttons for downloading zip files of result tables and figures produced. Use the *Save* switches at the bottom of each tool tab to include results in the downloadable zip file. Alternatively, most plots can be saved directly from the interactive plot interfaces. 
 
+[[images/abc_help1.png]]
+
 <img width="1280" height="720" src="https://github.com/user-attachments/assets/84071492-72b7-445d-b9ac-823c17f84043" />
 
 ### Data Inputs
