@@ -134,6 +134,8 @@ Most common problems encountered while using Pelorus trigger a notification warn
                                                                                         
 **Optionally Filter samples by metadata category:** Below the data inputs (steps 1-3), choose a metadata column. Set by which values to filter the data.
 
+<div style="font-size: 20px; font-weight: bold;">Header Text</div>
+
 <h3>Explore functional capabilities of influential sequence variables (e.g., taxa) with respect to sample map</h3>
 
 8. Choose the number of largest loading sequence variables from the settings <img src=images/gear.png width=14> menu (default 10). Then click **Plot sequences**. Loadings can be interpreted as the contribution of each sequence (e.g., ASV, OTU) to the X- and Y- axis components (e.g., PPC1 and PPC2). The largest loadings are therefore the most influential taxa in the current sample plot.
@@ -188,3 +190,5 @@ Most common problems encountered while using Pelorus trigger a notification warn
 
 <img src="images/NMF_help1.png" width = "100%" alt = "Help graphic for NMF">
 <img src="images/NMF_help2.png" width = "100%" alt = "Help graphic for NMF">
+
+## Alpha and Beta Diversity Help
