@@ -130,7 +130,7 @@ Most common problems encountered while using Pelorus trigger a notification warn
 7. Click **Map Samples/Refresh to run PPCA with current settings from steps 1-6. In the scatterplot generated, points are individual samples and clusters of points represent more closely related communities. The X and Y axes in these figures are components composed of microorganisms that most contribute to differences between sample communities. The variation in the data explained by the plot is shown in the title at the top as a percentage (e.g, 76% variation captured) along with the number of samples, total and filtered number of sequences (e.g., ASVs).
 
 <img src = "images/PPCA_help1.png" width = "100%" alt = "Help graphic for PPCA">
-<img src = "images/file_input_formats.png width" = "100%" alt = "Help graphic for PPCA>
+<img src = "images/file_input_formats.png width" = "100%" alt = "Help graphic for PPCA">
                                                                                         
 ##### **Optionally Filter samples by metadata category:** Below the data inputs (steps 1-3), choose a metadata column. Set by which values to filter the data.
 
