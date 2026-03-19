@@ -193,7 +193,7 @@ Below the data inputs (steps 1-3), choose a metadata column. Set by which values
 
 ## Alpha and Beta Diversity Help
 
-1. Select categorical metadata variable from the sidebar menu to group alpha and beta divsersity comparisons",style = "margin-bottom: 12px;"),
+1. Select categorical metadata variable from the sidebar menu to group alpha and beta divsersity comparisons
                               
 2. Click Alpha-Beta diversity button
 
@@ -245,4 +245,4 @@ Click Plot bar chart.
 
 6. The Plot bar chart button also produces an bar chart of abundances averaged over each group of the metadata variable. However, if individual samples are selected as in step 5, then the relative abundances within each sample are plotted. **Note the Other bars (yellow) included in the plot and legend.**
 
-tags$img(src = "abc_help2.png", width = "100%", alt = "Help graphic for ABC")
+<img src="images/abc_help2.png" width = "100%" alt = "Help graphic for ABC">       
