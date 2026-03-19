@@ -42,7 +42,7 @@ A ChatGPT AI assistant (AI Chat) is also available from the sidebar, pre-prompte
 
 7. The right side header menu identifies the user account being used and has buttons for downloading zip files of result tables and figures produced. Use the *Save* switches at the bottom of each tool tab to include results in the downloadable zip file. Alternatively, most plots can be saved directly from the interactive plot interfaces. 
 
-[[images/menu_help1.png]]
+<img src="images/menu_help1.png">
 
 ### Data Inputs
 
@@ -52,7 +52,6 @@ A ChatGPT AI assistant (AI Chat) is also available from the sidebar, pre-prompte
 
 3. **Data input:** Upload taxonomy table in one of two admissable format.
 
-![Help graphic for data input](images/file_input_formats.png|Help graphic for data input)
 <img alt="Help graphic for data input" src="images/file_input_formats.png">
 
 ### Best Practices
@@ -79,7 +78,7 @@ If biomarker discovery is a research objective, SuR(F) may additionally identify
 
 7. **Output:** Save or download results (tables and figures) directly from interactive plots or using the Save switches at the bottom of each tab.
 
-<img width="1280" height="720" src="https://github.com/user-attachments/assets/e4c01a9e-bf8a-4557-8ec3-347b69c2025d" />
+<img src="images/best_practices_flowchart.png">
 
 ### Example Parameter Settings
 
