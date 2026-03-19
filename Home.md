@@ -147,7 +147,7 @@ Most common problems encountered while using Pelorus trigger a notification warn
 
 12. Choose influential taxa with reported functions relevant to research questions or operational objectives from the plots in step 8-11. These taxa will be overlaid as arrows pointing to where they are more prevalent in the PPC map.
 
-<img src = "PPCA_help2.png", width = "100%", alt = "Help graphic for PPCA">
+<img src = "images/PPCA_help2.png", width = "100%", alt = "Help graphic for PPCA">
 
 <h3>Interactively select samples for integrated analysis</h3>
 
