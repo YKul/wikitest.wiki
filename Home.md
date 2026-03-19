@@ -130,7 +130,6 @@ Most common problems encountered while using Pelorus trigger a notification warn
 7. Click **Map Samples/Refresh to run PPCA with current settings from steps 1-6. In the scatterplot generated, points are individual samples and clusters of points represent more closely related communities. The X and Y axes in these figures are components composed of microorganisms that most contribute to differences between sample communities. The variation in the data explained by the plot is shown in the title at the top as a percentage (e.g, 76% variation captured) along with the number of samples, total and filtered number of sequences (e.g., ASVs).
 
 <img src = "images/PPCA_help1.png" width = "100%" alt = "Help graphic for PPCA">
-
 <img src = "images/file_input_formats.png" width = "100%" alt = "Help graphic for PPCA"><br/><br/>
                                                                                         
 **Optionally Filter samples by metadata category:** Below the data inputs (steps 1-3), choose a metadata column. Set by which values to filter the data.
@@ -151,3 +150,41 @@ Most common problems encountered while using Pelorus trigger a notification warn
 
 <h3>Interactively select samples for integrated analysis</h3>
 
+13. Select sample points of interest using interactive plot tools
+
+14. Selected points are displayed and can be added as a metadata categorical variable grouping or cleared to start again.
+
+15. Setting a visual label for \"PPCA Selected\" sample points displays the \"In\" and \"Out\" groups
+
+<img src="images/PPCA_help3.png" width = "100%" alt = "Help graphic for PPCA">
+
+## Differential Abundance (DA) Diagnostics
+
+1. Set the quantile range of count variables to filter. The default is to retain only the largest 10% of sequence counts and remove the lowest 90%. This can be adjusted to include less abundant or conditionally rarer sequence variables (e.g., taxa). Alternatively, choose specific taxa with which to conduct DA tests from the bacteria symbol menu.
+
+2. **Note:** From the sidebar, set the metadata grouping variable you want to use to test DA of sample groups. At any time you can also optionally filter data by categories or values.
+
+3. Click **radEmu** to run the DA test and output a volcano plot of the estimated DA sequence variables. Log-scale positive (red) and negative (blue) estimates are on the x-axis corresponding to larger and smaller abundances relateive to the referece group. Standard errors are on the y-axis. Sequences closer to the lower left and right corners of the plot are more significant.
+
+<img src="images/DA_help1.png" width = "100%" alt = "Help graphic for DA">
+
+4. Hover over points to determine which sequences of interest to test for DA estimation.
+
+5. Choose sequences (e.g., taxa) to test and from which group to test them. Click **radEmu Test** to obtain a table of variables names, group memberships, estimates, multiplicative difference in abundance, and p-values.
+
+<img src="images/DA_help2.png" width = "100%" alt = "Help graphic for DA">
+
+## Non-negative Matrix Factorization (NMF) Community Assembly Dynamics
+
+1. Set the quantile range of count variables to filter. The default is to retain only the largest 10% of sequence counts and remove the lowest 90%. This can be adjusted to include less abundant or conditionally rarer sequence variables (e.g., taxa).
+
+2. Set X-axis and Y-axis metadata covariates to visualize NMF assemblages. Both discrete and continuous variables can be selected. The positions of sample pie chart points within discrete categories are arbitrary and plotted to visually separate samples. Optionally log transform positive larger scale measurements
+
+3. Choose the number of assemblages (k) into which the sample community should be factored. This can be thought of as potentially a number of subsystems or sub-communities of the microbiome with biological interpretations based on environmental metadata. Click \"Community Assembly\" to model.
+
+4. Optionally, model and compare another number of assemblages k, different than step 3.
+
+5. Example plot of three NMF assemblages from demo dataset 1 showing sample assemblage compositions based on metadata categories of nutrient addition and sample source (free-floating planktonic vs sessile biofilms).
+
+<img src="images/NMF_help1.png" width = "100%" alt = "Help graphic for NMF">
+<img src="images/NMF_help2.png" width = "100%" alt = "Help graphic for NMF">
